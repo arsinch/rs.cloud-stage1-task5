@@ -1,0 +1,37 @@
+{% extends 'main/base.html' %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-8 mx-auto">
+        <h1>{{ title }}</h1>
+        <p class="lead">{{ message }}</p>
+        
+        <h2>Возможности проекта</h2>
+        <ul class="list-group">
+            <li class="list-group-item">Django 5.2.5</li>
+            <li class="list-group-item">Bootstrap 5 для стилизации</li>
+            <li class="list-group-item">SQLite база данных</li>
+            <li class="list-group-item">Русская локализация</li>
+            <li class="list-group-item">Адаптивный дизайн</li>
+        </ul>
+
+        <h2 class="mt-4">Структура проекта</h2>
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Основные компоненты</h5>
+                <ul>
+                    <li><strong>myproject/</strong> - основные настройки проекта</li>
+                    <li><strong>main/</strong> - главное приложение</li>
+                    <li><strong>templates/</strong> - HTML шаблоны</li>
+                    <li><strong>static/</strong> - статические файлы (CSS, JS)</li>
+                    <li><strong>requirements.txt</strong> - зависимости проекта</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <a href="{% url 'home' %}" class="btn btn-secondary">← Вернуться на главную</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

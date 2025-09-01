@@ -1,0 +1,42 @@
+{% extends 'main/base.html' %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-8 mx-auto">
+        <div class="jumbotron bg-light p-5 rounded">
+            <h1 class="display-4">{{ title }}</h1>
+            <p class="lead">{{ message }}</p>
+            <hr class="my-4">
+            <p>Это базовый Django проект с современным дизайном.</p>
+            <a class="btn btn-primary btn-lg" href="{% url 'about' %}" role="button">Узнать больше</a>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Django</h5>
+                <p class="card-text">Мощный веб-фреймворк для Python.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Bootstrap</h5>
+                <p class="card-text">Современный CSS фреймворк для создания адаптивных интерфейсов.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">SQLite</h5>
+                <p class="card-text">Легкая встраиваемая база данных.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
